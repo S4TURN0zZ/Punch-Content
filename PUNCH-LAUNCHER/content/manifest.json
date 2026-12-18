@@ -1,0 +1,21 @@
+{
+  "hero": {
+    "image": "moon.png",
+    "title": "Shattered Moon",
+    "subtitle": "Tu mundo, tu rendimiento. Entra a Minecraft con Punch Client."
+  },
+  "news": [
+    {
+      "title": "Punch Client 0.3",
+      "category": "ACTUALIZACIÓN",
+      "description": "Nuevo panel, cuentas, skins y HUD configurable con Shift derecho en Minecraft 1.21.1.",
+      "image": "launch.png"
+    },
+    {
+      "title": "Rendimiento y módulos",
+      "category": "MÓDULOS",
+      "description": "Sodium, Lithium, Iris, skins 3D y emotes según compatibilidad.",
+      "image": "mods.png"
+    }
+  ]
+}
