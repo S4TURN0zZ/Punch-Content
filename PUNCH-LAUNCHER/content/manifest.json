@@ -6,6 +6,12 @@
   },
   "news": [
     {
+      "title": "A New Era Begins",
+      "category": "LANZAMIENTO",
+      "description": "¡Bienvenido a Punch Client v0.4 Beta! Descubre una nueva forma de disfrutar Minecraft.",
+      "image": "release-04.png"
+    },
+    {
       "title": "Punch Client 0.4",
       "category": "ACTUALIZACIÓN",
       "description": "Nuevo Punch Legacy para 1.8.9, interfaz con animaciones y canal público de novedades.",
