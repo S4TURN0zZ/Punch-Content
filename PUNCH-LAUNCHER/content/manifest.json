@@ -6,15 +6,15 @@
   },
   "news": [
     {
-      "title": "Punch Client 0.3",
+      "title": "Punch Client 0.4",
       "category": "ACTUALIZACIÓN",
-      "description": "Nuevo panel, cuentas, skins y HUD configurable con Shift derecho en Minecraft 1.21.1.",
+      "description": "Nuevo Punch Legacy para 1.8.9, interfaz con animaciones y canal público de novedades.",
       "image": "launch.png"
     },
     {
       "title": "Rendimiento y módulos",
       "category": "MÓDULOS",
-      "description": "Sodium, Lithium, Iris, skins 3D y emotes según compatibilidad.",
+      "description": "Sodium, Lithium e Iris en perfiles compatibles. OptiFine importable en 1.8.9 Forge.",
       "image": "mods.png"
     }
   ]
