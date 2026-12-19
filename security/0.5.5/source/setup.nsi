@@ -1,4 +1,4 @@
-Unicode True
+﻿Unicode True
 Name "Punch Client"
 OutFile "dist\Punch-Client-Setup.exe"
 InstallDir "$LOCALAPPDATA\Programs\Punch Client"
@@ -28,7 +28,8 @@ Section "Uninstall"
   SetShellVarContext current
   StrCpy $CleanMode "--uninstall-keep"
   IfSilent clean_run
-  MessageBox MB_YESNOCANCEL|MB_ICONQUESTION "Se eliminan las cuentas de Microsoft guardadas en Punch.$\r$\n$\r$\n¿Eliminar también los mundos, mods, ajustes y descargas locales? Esta opción es irreversible.$\r$\n$\r$\nSí: eliminación completa.$\r$\nNo: conservar los archivos de juego.$\r$\nCancelar: no desinstalar." IDYES clean_all IDNO clean_run IDCANCEL clean_cancel
+  MessageBox MB_YESNOCANCEL|MB_ICONQUESTION "Se eliminan las cuentas de Microsoft guardadas en Punch.$\r$\n$\r$\n¿Eliminar también los mundos, mods, ajustes y descargas locales? Esta opción es irreversible.$\r$\n$\r$\nSí: eliminación completa.$\r$\nNo: conservar los archivos de juego.$\r$\nCancelar: no desinstalar." IDYES clean_all IDNO clean_run
+  Goto clean_cancel
   clean_all:
     StrCpy $CleanMode "--uninstall-full"
   clean_run:
