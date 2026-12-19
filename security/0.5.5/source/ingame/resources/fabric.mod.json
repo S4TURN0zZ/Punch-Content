@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"punch_hud","version":"0.3.0","name":"PUNCH HUD","description":"PUNCH client-side HUD and layout editor","environment":"client","entrypoints":{"client":["punch.Punch"]},"mixins":["punch.mixins.json"],"depends":{"fabricloader":">=0.16.0","minecraft":"1.21.1","java":">=21","fabric-api":"*"}}
