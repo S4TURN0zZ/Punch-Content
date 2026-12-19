@@ -1,0 +1,44 @@
+{
+  "version": "0.5.5",
+  "channel": "beta",
+  "platform": "Windows x64",
+  "commit": "ddf9ef0d83761f9e08ad5a6190aca2b7bf814ba0",
+  "build_run": "https://github.com/S4TURN0zZ/KO-Client/actions/runs/50542203489",
+  "build_checks": {
+    "automated_windows": "passed",
+    "official_prism_download": "passed",
+    "installer": "passed",
+    "uninstaller_silent_preserve_worlds_and_remove_accounts": "passed",
+    "full_reset": "passed",
+    "real_minecraft_with_optifine": "not_tested"
+  },
+  "signature": "unsigned",
+  "antivirus": {
+    "status": "not_scanned",
+    "note": "No se ha publicado análisis independiente. El enlace de consulta por hash no representa un informe existente."
+  },
+  "files": [
+    {
+      "name": "Punch-Client-0.5.5.exe",
+      "sha256": "5dcb51e073a13d3635093aac398ffd24c6d9465631c2cda2ccd4aa245e78fa3a",
+      "bytes": 17761237,
+      "virustotal_lookup": "https://www.virustotal.com/gui/file/5dcb51e073a13d3635093aac398ffd24c6d9465631c2cda2ccd4aa245e78fa3a"
+    },
+    {
+      "name": "Punch-Client-0.5.5-Setup.exe",
+      "sha256": "846045b33c1f71599bf2510787a7be4537e37b696a97cc082cc3f42e58176117",
+      "bytes": 17722329,
+      "virustotal_lookup": "https://www.virustotal.com/gui/file/846045b33c1f71599bf2510787a7be4537e37b696a97cc082cc3f42e58176117"
+    },
+    {
+      "name": "Punch-Client-0.5.5-Portable.zip",
+      "sha256": "89b6727d70ba5e331efef52ffa91021343dbfce4b885395e6e4ff8212d0a79a3",
+      "bytes": 18735094
+    },
+    {
+      "name": "PUNCH-Launcher-Source.zip",
+      "sha256": "b8546c4ec71f00cf8c32c7369b05f5d48f7398424d1be34e1e6434ed6014d944",
+      "bytes": 1171466
+    }
+  ]
+}
