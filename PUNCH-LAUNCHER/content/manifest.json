@@ -1,9 +1,11 @@
-
 {
   "hero": {
     "image": "moon.png",
     "title": "Shattered Moon",
-    "subtitle": "Tu mundo, tu rendimiento. Entra a Minecraft con Punch Client."
+    "subtitle": "Tu mundo, tu rendimiento. Entra a Minecraft con Punch Client.",
+    "launcher_image": "moon.png",
+    "image_mode": "cover",
+    "launcher_image_mode": "cover"
   },
   "news": [
     {
@@ -11,21 +13,33 @@
       "category": "LANZAMIENTO",
       "description": "¡Punch Client v0.1 Beta ya está aquí! Comienza una nueva experiencia de Minecraft con nuestro primer lanzamiento público.",
       "image": "release-web.png",
-      "launcherImage": "release-launcher.png"
+      "launcherImage": "release-launcher.png",
+      "image_center": "release-web.png",
+      "image_full": "release-web.png",
+      "launcher_image_center": "release-launcher.png",
+      "launcher_image_full": "release-launcher.png"
     },
     {
       "title": "Meet Punch Client",
       "category": "DESCUBRE PUNCH",
       "description": "Conoce Punch Client, un cliente diseñado para ofrecerte una experiencia de Minecraft más completa, con una interfaz renovada, herramientas integradas y personalización.",
       "image": "meet-web.png",
-      "launcherImage": "meet-launcher.png"
+      "launcherImage": "meet-launcher.png",
+      "image_center": "meet-web.png",
+      "image_full": "meet-web.png",
+      "launcher_image_center": "meet-launcher.png",
+      "launcher_image_full": "meet-launcher.png"
     },
     {
       "title": "Performance & Modules",
       "category": "MÓDULOS",
       "description": "Mejora tu experiencia con herramientas de optimización y módulos compatibles. Descubre Sodium, Lithium, Iris y OptiFine.",
       "image": "mods-web.png",
-      "launcherImage": "mods-launcher.png"
+      "launcherImage": "mods-launcher.png",
+      "image_center": "mods-web.png",
+      "image_full": "mods-web.png",
+      "launcher_image_center": "mods-launcher.png",
+      "launcher_image_full": "mods-launcher.png"
     }
   ]
 }
