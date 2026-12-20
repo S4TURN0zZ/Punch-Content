@@ -1,3 +1,4 @@
+
 {
   "hero": {
     "image": "moon.png",
@@ -8,20 +9,23 @@
     {
       "title": "A New Era Begins",
       "category": "LANZAMIENTO",
-      "description": "¡Bienvenido a Punch Client v0.4 Beta! Descubre una nueva forma de disfrutar Minecraft.",
-      "image": "release-04.png"
+      "description": "¡Punch Client v0.1 Beta ya está aquí! Comienza una nueva experiencia de Minecraft con nuestro primer lanzamiento público.",
+      "image": "release-web.png",
+      "launcherImage": "release-launcher.png"
     },
     {
-      "title": "Punch Client 0.4",
-      "category": "ACTUALIZACIÓN",
-      "description": "Nuevo Punch Legacy para 1.8.9, interfaz con animaciones y canal público de novedades.",
-      "image": "launch.png"
+      "title": "Meet Punch Client",
+      "category": "DESCUBRE PUNCH",
+      "description": "Conoce Punch Client, un cliente diseñado para ofrecerte una experiencia de Minecraft más completa, con una interfaz renovada, herramientas integradas y personalización.",
+      "image": "meet-web.png",
+      "launcherImage": "meet-launcher.png"
     },
     {
-      "title": "Rendimiento y módulos",
+      "title": "Performance & Modules",
       "category": "MÓDULOS",
-      "description": "Sodium, Lithium e Iris en perfiles compatibles. OptiFine importable en 1.8.9 Forge.",
-      "image": "mods.png"
+      "description": "Mejora tu experiencia con herramientas de optimización y módulos compatibles. Descubre Sodium, Lithium, Iris y OptiFine.",
+      "image": "mods-web.png",
+      "launcherImage": "mods-launcher.png"
     }
   ]
 }
